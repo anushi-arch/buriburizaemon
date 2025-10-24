@@ -1,0 +1,22 @@
+CREATE TABLE missions (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    mission_name VARCHAR(100) NOT NULL,
+    launch_date DATE NOT NULL,
+    duration INT NOT NULL,
+    status VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO missions (mission_name, launch_date, duration, status) VALUES
+('Apollo 11', '1969-07-16', 8, 'Completed'),
+('Challenger STS-51-L', '1986-01-28', 0, 'Failed'),
+('Hubble Space Telescope', '1990-04-24', 3650, 'Ongoing'),
+('Mars Rover Curiosity', '2011-11-26', 687, 'Ongoing'),
+('James Webb Space Telescope', '2021-12-25', 3650, 'Ongoing');
