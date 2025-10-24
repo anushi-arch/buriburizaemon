@@ -1,124 +1,130 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>space</title>
-<link rel="stylesheet" href="style.css">
-<!-- Link to the external CSS file -->
-<link rel="stylesheet" href="styles.css">
-    <!--font awesome  -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space</title>
+    <!-- Only one CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
- </head>
-    <body>
-        <script src="script.js"></script>
-<!-- main section header -->
- <header>
-    <!-- first sub header -->
-     <nav class="navbar">
-        <a href="https://www.nasa.gov/">
-            <img fetchpriority="high" width="80" height="60.58" alt="NASA Logo" src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png" srcset="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg">
-        </a>       
-            <ul class="navbar-list">
-           <a href="https://www.nasa.gov/news/all-news/"><li><i class="fa-solid fa-house navbar_icons"></i> Topics </li></a>
-<a href="https://blogs.nasa.gov/spacestation/"><li><i class="fa-solid fa-list navbar_icons"></i> Missions </li></a>
-          <a href="https://www.nasa.gov/image-of-the-day/"> <li><i class="fa-solid fa-image navbar_icons"></i> Galleries </li></a>
-          
-          <a href="https://www.nasa.gov/live/"><li><i class="fa-solid fa-tv navbar_icons"></i> NASA Tv </li></a>
-           <a href="https://www.nasa.gov/interactives/"><li><i class="fa-solid fa-thumbs-up navbar_icons"></i> Follow Us</li></a>
-          <a href="https://www.nasa.gov/apps/"> <li><i class="fa-solid fa-circle-down navbar_icons"></i> Downloads</li></a>
-<a href="https://www.nasa.gov/nasa-impact/"><li><i class="fa-solid fa-circle-info navbar_icons"></i> About</li></a>
-          <a href="https://www.nasa.gov/learning-resources/"><li><i class="fa-solid fa-person navbar_icons"></i> NASA Audience </li></a>
-          <a href="../backend/register.php"><li><i class="fa-solid fa-address-card"></i>Register</li></a>
- </ul>
- <div class="navbar_search">
-    <input type="text" placeholder="SEARCH">
-    <label>
-    <i class="fa-solid fa-magnifying-glass"></i>  
-    </div>
-     </nav>
-     <!-- second sub header -->
-      <div class="header_body">
-        <div class="header_body_left">
-    <h1 class="header_title">National Aeronautics and Space Administration <span>(NASA)</span></h1>
-    <p class="header_desc">"At NASA, we make Air and Space available for everyone"</p>
-<a href="https://www.nasa.gov/nasa-missions/"><button class="header_btn"> Mission Updates </button></a>
-</div>
-    <!-- News Popup -->
-    <div id="newsPopup">
-        <button id="closeBtn">X</button>
-        <div id="headline">Breaking News:</div>
-        <div id="details">This is a sample news message that will show in the popup.</div>
-    </div>
-    <!-- Link to the external JavaScript file -->
-    <script src="script.js"></script>
-</header>
-</body>
-<header>
-<div class="header_new_page">
-    <h3 class="page-heading-md font-weight-extrabold line-height-heading-1 color-spacesuit-white-important">Voyager’s Interstellar Future&nbsp;</h3>
-<p> NASA's Voyager mission launched in the 1970s. Today, it's making history as it conducts new science. But how are two spacecraft from the '70s not just surviving, but thriving farther out in space than any other spacecraft has been before?
-</p>
-<span class="line-height-alt-1_color-spacesuit-white-important"><a href="https://science.nasa.gov/missions/voyager-program/still-kickin-since-the-70s-nasas-voyager-mission-keeps-exploring/"> Learn More</a><span class="usa-sr-only"> about Voyager’s Interstellar Future&nbsp;</span>
-</span>
-</div>
-</header>
-</body>
+</head>
 <body>
-<header>
-    <h1>The Universe and Types of Pictures</h1>
-    <p>Explore the beauty and vastness of the universe through stunning images.</p>
-<section>
-    <h2>Welcome to the Universe</h2>
-    <p>The universe is an immense and mysterious place filled with wonders. From distant galaxies to the tiniest particles, it is a place where science and imagination meet. The universe is not only about what is seen through telescopes, but also the unseen phenomena that we are still striving to understand.</p>
-    
-    <div class="description">
-        <h2>Types of Universe Pictures</h2>
-        <p>Here are some types of pictures that help us understand the vastness and complexity of the universe:</p>
-        <ul>
-            <li><strong>Astronomical Images:</strong> Images captured by powerful telescopes, showcasing planets, stars, and other celestial bodies.</li>
-            <li><strong>Deep Space Photography:</strong> Images taken from the farthest reaches of space, showing distant galaxies and nebulae.</li>
-            <li><strong>Galactic Photography:</strong> Close-up images of galaxies, their stars, and planetary systems.</li>
-        </ul>
-    </div>
-<button class="btn" onclick="showImages()">Click to View Universe Images</button>
-<div id="image-gallery" class="image-gallery" style="display:none;">
-        <img src="C:\Users\LENOVO\Desktop\bca 2nd year\backend\project\frontend\images\galaxy.jpg" alt="Galaxy M87" title="Galaxy M87">
-        <img src="C:\Users\LENOVO\Desktop\bca 2nd year\backend\project\frontend\images\2.jpg" alt="Saturn's Planetary System" title="Saturn's Planetary System">
-     </div>
+    <!-- Main Header -->
+    <header>
+        <nav class="navbar">
+            <a href="https://www.nasa.gov/">
+                <img fetchpriority="high" width="80" height="60.58" alt="NASA Logo" 
+                src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo@2x.png" 
+                srcset="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg">
+            </a>
+
+            <ul class="navbar-list">
+                <li><a href="https://www.nasa.gov/news/all-news/"><i class="fa-solid fa-house navbar_icons"></i> Topics</a></li>
+                <li><a href="https://blogs.nasa.gov/spacestation/"><i class="fa-solid fa-list navbar_icons"></i> Missions</a></li>
+                <li><a href="https://www.nasa.gov/image-of-the-day/"><i class="fa-solid fa-image navbar_icons"></i> Galleries</a></li>
+                <li><a href="https://www.nasa.gov/live/"><i class="fa-solid fa-tv navbar_icons"></i> NASA Tv</a></li>
+                <li><a href="https://www.nasa.gov/interactives/"><i class="fa-solid fa-thumbs-up navbar_icons"></i> Follow Us</a></li>
+                <li><a href="https://www.nasa.gov/apps/"><i class="fa-solid fa-circle-down navbar_icons"></i> Downloads</a></li>
+                <li><a href="https://www.nasa.gov/nasa-impact/"><i class="fa-solid fa-circle-info navbar_icons"></i> About</a></li>
+                <li><a href="https://www.nasa.gov/learning-resources/"><i class="fa-solid fa-person navbar_icons"></i> NASA Audience</a></li>
+                <li><a href="../backend/register.php"><i class="fa-solid fa-address-card"></i> Register</a></li>
+            </ul>
+
+            <div class="navbar_search">
+                <input type="text" placeholder="SEARCH">
+                <label><i class="fa-solid fa-magnifying-glass"></i></label>
+            </div>
+        </nav>
+
+        <div class="header_body">
+            <div class="header_body_left">
+                <h1 class="header_title">National Aeronautics and Space Administration <span>(NASA)</span></h1>
+                <p class="header_desc">"At NASA, we make Air and Space available for everyone"</p>
+                <a href="https://www.nasa.gov/nasa-missions/"><button class="header_btn">Mission Updates</button></a>
+            </div>
+
+            <!-- News Popup -->
+            <div id="newsPopup">
+                <button id="closeBtn">X</button>
+                <div id="headline">Breaking News:</div>
+                <div id="details">This is a sample news message that will show in the popup.</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Voyager Section -->
+    <section class="header_new_page">
+        <h3 class="page-heading-md font-weight-extrabold line-height-heading-1 color-spacesuit-white-important">
+            Voyager’s Interstellar Future
+        </h3>
+        <p>
+            NASA's Voyager mission launched in the 1970s. Today, it's making history as it conducts new science. 
+            But how are two spacecraft from the '70s not just surviving, but thriving farther out in space than any other spacecraft has been before?
+        </p>
+        <span class="line-height-alt-1_color-spacesuit-white-important">
+            <a href="https://science.nasa.gov/missions/voyager-program/still-kickin-since-the-70s-nasas-voyager-mission-keeps-exploring/">Learn More</a>
+        </span>
     </section>
-<!-- Link to the external JavaScript file -->
-    <script src="script.js"></script>
-</header>
- </body>
- <body>
-<header>
-        <h1>Exploring Galaxies</h1>
-        <p>Learn about the fascinating world of galaxies.</p>
-     <section>
+
+    <!-- Universe Section -->
+    <section>
+        <header>
+            <h1>The Universe and Types of Pictures</h1>
+            <p>Explore the beauty and vastness of the universe through stunning images.</p>
+        </header>
+
+        <h2>Welcome to the Universe</h2>
+        <p>The universe is an immense and mysterious place filled with wonders. From distant galaxies to the tiniest particles, it is a place where science and imagination meet.</p>
+
+        <div class="description">
+            <h2>Types of Universe Pictures</h2>
+            <ul>
+                <li><strong>Astronomical Images:</strong> Images captured by powerful telescopes, showcasing planets, stars, and other celestial bodies.</li>
+                <li><strong>Deep Space Photography:</strong> Images taken from the farthest reaches of space, showing distant galaxies and nebulae.</li>
+                <li><strong>Galactic Photography:</strong> Close-up images of galaxies, their stars, and planetary systems.</li>
+            </ul>
+        </div>
+
+        <button class="btn" onclick="showImages()">Click to View Universe Images</button>
+        <div id="image-gallery" class="image-gallery" style="display:none;">
+            <img src="images/galaxy.jpg" alt="Galaxy M87" title="Galaxy M87">
+            <img src="images/2.jpg" alt="Saturn's Planetary System" title="Saturn's Planetary System">
+        </div>
+    </section>
+
+    <!-- Galaxies Section -->
+    <section>
+        <header>
+            <h1>Exploring Galaxies</h1>
+            <p>Learn about the fascinating world of galaxies.</p>
+        </header>
+
         <h2>What Are Galaxies?</h2>
         <p>Galaxies are massive systems of stars, gas, dust, and dark matter bound together by gravity. They come in different shapes and sizes, with the Milky Way being our home galaxy.</p>
-         <div class="description">
+
+        <div class="description">
             <h3>Types of Galaxies</h3>
-            <p>Galaxies can be classified into several categories:</p>
             <ul>
                 <li><strong>Spiral Galaxies:</strong> These galaxies have a spiral structure with arms extending out from the center.</li>
                 <li><strong>Elliptical Galaxies:</strong> These galaxies are round or oval in shape and have a smooth, featureless light profile.</li>
                 <li><strong>Irregular Galaxies:</strong> These galaxies do not have a regular shape and can appear chaotic and uneven.</li>
             </ul>
         </div>
-<button class="btn" onclick="showGalaxyImage()">Click to See a Galaxy Image</button>
- <div id="galaxy-image" class="image-gallery" style="display:none;">
-            <img src="C:\Users\LENOVO\Desktop\bca 2nd year\backend\project\frontend\images\3.jpg" alt="Galaxy NGC 2244" title="Galaxy NGC 2244">
+
+        <button class="btn" onclick="showGalaxyImage()">Click to See a Galaxy Image</button>
+        <div id="galaxy-image" class="image-gallery" style="display:none;">
+            <img src="images/3.jpg" alt="Galaxy NGC 2244" title="Galaxy NGC 2244">
         </div>
     </section>
- <footer>
+
+    <!-- Footer -->
+    <footer>
         <p>&copy; 2024 Galaxy Exploration</p>
     </footer>
-<!-- Link to the external JavaScript file -->
+
+    <!-- Only one JS file -->
     <script src="script.js"></script>
-</header>
 </body>
- </html>-
+</html>
