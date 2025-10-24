@@ -1,6 +1,6 @@
 <?php
 session_start();
-include('includes/connect.php');
+include('connect.php');
 
 // Show errors during development (remove in production)
 ini_set('display_errors', 1);
